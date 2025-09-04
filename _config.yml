@@ -1,0 +1,8 @@
+title: QR Pro - Professional QR Code Scanner & Generator
+description: A modern, professional web application for scanning and generating QR codes with beautiful UI and comprehensive features.
+theme: minima
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
